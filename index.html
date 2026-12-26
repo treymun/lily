@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#211635">
+<title>Lily and the Pink Hour · A Unicorn Mystery</title>
+<meta name="description" content="A unicorn crashes a wedding and a whole kingdom loses its sunset. Ride, fly and solve the mystery of Rosavelle in this free offline adventure for Windows and Android.">
+<link rel="canonical" href="https://treymun.github.io/lily/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://treymun.github.io/lily/">
+<meta property="og:title" content="Lily and the Pink Hour">
+<meta property="og:description" content="A runaway unicorn. A missing sunset. One very suspicious wedding cake. Play free on Windows and Android.">
+<meta property="og:image" content="https://treymun.github.io/lily/assets/share.png">
+<meta property="og:image:alt" content="Lily with her pink unicorn Crumpet in Rosepetal Village">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/Lily.svg" type="image/svg+xml">
+<link rel="preload" href="assets/rosepetal.webp" as="image" fetchpriority="high">
+<link rel="preload" href="assets/BerkshireSwash-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#game">Skip to game</a>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="petal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff6c7"/><stop offset=".6" stop-color="#ffb6bf"/><stop offset="1" stop-color="#e86f92"/>
+    </linearGradient>
+    <symbol id="bloom" viewBox="0 0 70 68">
+      <g stroke="#ffdfa6" fill="url(#petal)" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M35 46C24 36 24 21 35 5Q51 28 35 46Z"/>
+        <path d="M33 46C29 26 19 20 7 19C13 36 19 40 33 46ZM37 46C41 26 51 20 63 19C57 36 51 40 37 46Z"/>
+        <path d="M30 47Q17 35 2 42Q12 44 17 51Q23 56 30 47ZM40 47Q53 35 68 42Q58 44 53 51Q47 56 40 47Z"/>
+      </g>
+      <path d="M35 25Q37 43 50 45Q37 48 35 63Q33 48 20 45Q33 43 35 25Z" fill="#fff6ba" stroke="#b67047"/>
+      <path d="M14 3L15.3 8L20 9L15.3 10.4L14 15L12.6 10.4L8 9L12.6 8ZM55 3L56 7L60 8L56 9L55 13L54 9L50 8L54 7Z" fill="#ffdc91"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 30 38">
+      <path d="M15 0C16 13 18 17 30 19C18 21 16 25 15 38C14 25 12 21 0 19C12 17 14 13 15 0Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 26 26"><path d="M4 13h18m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18L18 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M4 15v4q0 1 1 1h14q1 0 1-1v-4M12 3v12m-5-5 5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="windows" viewBox="0 0 32 32" fill="currentColor"><path d="M2 5.9 13.4 4.3V15H2zm13.1-1.8L30 2v13H15.1ZM2 16.7h11.4v10.7L2 25.8Zm13.1 0H30V30l-14.9-2.3Z"/></symbol>
+    <symbol id="android" viewBox="0 0 36 36">
+      <path d="M1 26.5a17 17 0 0 1 8.13-13.1L6.21 8.35a.93.93 0 0 1 1.61-.93l2.96 5.12a17.9 17.9 0 0 1 14.44 0l2.96-5.12a.93.93 0 0 1 1.61.93l-2.92 5.05A17 17 0 0 1 35 26.5ZM10.22 19.7a1.55 1.55 0 1 0 3.1 0 1.55 1.55 0 1 0-3.1 0m12.46 0a1.55 1.55 0 1 0 3.1 0 1.55 1.55 0 1 0-3.1 0" fill-rule="evenodd" fill="currentColor"/>
+    </symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="flourish" viewBox="0 0 130 30">
+      <g fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M5 23Q32 2 81 15Q108 22 119 15C138 3 97 -3 106 12Q108 15 113 13" stroke-width="1.4"/>
+        <path d="M42 12Q67 10 77 20Q91 32 97 20M68 13Q65 5 72 3Q80 2 78 7"/>
+      </g>
+      <path d="M37 11Q18 10 14 17Q24 16 37 11ZM46 14Q35 15 28 25Q37 24 46 14ZM60 12Q42 12 42 3Q52 2 60 12Z" fill="currentColor"/>
+      <circle cx="3" cy="25" r="2" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="splash" id="home">
+  <img class="scene" width="1728" height="1080" src="assets/rosepetal.webp" fetchpriority="high" alt="Lily waves beside Crumpet, a pink unicorn with a golden horn.">
+  <div class="sky" aria-hidden="true"></div>
+  <div class="dust" aria-hidden="true"></div>
+  <header>
+    <a href="#home" class="brand" aria-label="Lily and the Pink Hour home"><svg class="icon " aria-hidden="true"><use href="#bloom"/></svg><span>Lily</span></a>
+    <nav aria-label="Main" id="navigation">
+      <a href="#home" aria-current="location">Home</a><a href="#gallery">Gallery</a><a href="#world">World map</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="top-download" href="#download"><svg class="icon " aria-hidden="true"><use href="#down"/></svg> Download</a>
+    <button type="button" class="nav-toggle" aria-controls="navigation" aria-label="Open menu" aria-expanded="false" hidden><span></span><span></span><span></span></button>
+  </header>
+  <div class="intro" id="game">
+    <div class="hero-content">
+      <h1 aria-label="Lily and the Pink Hour">
+        <span class="lily"><svg class="icon shine one" aria-hidden="true"><use href="#star"/></svg><svg class="icon shine two" aria-hidden="true"><use href="#star"/></svg>Lily<svg class="icon shine three" aria-hidden="true"><use href="#star"/></svg><svg class="icon shine four" aria-hidden="true"><use href="#star"/></svg></span>
+        <span class="linker"><svg class="icon curl" aria-hidden="true"><use href="#flourish"/></svg>and the<svg class="icon curl" aria-hidden="true"><use href="#flourish"/></svg></span>
+        <span class="hour">Pink Hour</span>
+      </h1>
+      <p class="promise">Ride a unicorn, follow the clues, and bring<br class="desktop-only"> the sunset back to Rosavelle.</p>
+      <div class="stores"><a class="store windows" href="https://github.com/treymun/lily/releases/download/v4.0.0/Lily-and-the-Pink-Hour-4.0-Windows-x64.zip"><svg class="icon " aria-hidden="true"><use href="#windows"/></svg><span><small>Download for</small><strong>Windows</strong></span><span class="sr"> x64 · ZIP · 189 MB</span></a>
+<a class="store android" href="https://github.com/treymun/lily/releases/download/v4.0.0/Lily-and-the-Pink-Hour-4.0-Android.apk"><svg class="icon " aria-hidden="true"><use href="#android"/></svg><span><small>Download for</small><strong>Android</strong></span><span class="sr"> APK · 243 MB</span></a></div>
+      <p class="availability">Free to play <svg class="icon " aria-hidden="true"><use href="#star"/></svg> Offline adventure <svg class="icon " aria-hidden="true"><use href="#star"/></svg> Version 4.0</p>
+    </div>
+  </div>
+  <div class="rim" aria-hidden="true">
+    <svg viewBox="0 0 1440 88" preserveAspectRatio="none">
+      <path d="M-10 18Q250 76 570 46Q686 34 720 28Q754 34 870 46Q1190 76 1450 18" stroke="#fcd397" fill="none" stroke-width="1.5"/>
+      <path d="M-10 27Q250 85 570 55Q686 43 720 37Q754 43 870 55Q1190 85 1450 27V89H-10Z" fill="var(--paper)" stroke="#fedda8" stroke-width="2"/>
+    </svg>
+  </div>
+  <a class="descend" href="#gallery" aria-label="See game screenshots"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="m6 11 8 8 8-8" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.4" stroke-linecap="round"/></svg></a>
+</div>
+<main>
+  <section id="gallery" class="gallery" aria-label="In-game screenshots">
+    <h2 class="section-title"><svg class="icon " aria-hidden="true"><use href="#star"/></svg>A glimpse of Rosavelle<svg class="icon " aria-hidden="true"><use href="#star"/></svg></h2>
+    <div class="carousel">
+      <button type="button" data-turn="-1" aria-label="Previous screenshots" class="round previous" hidden><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></button>
+      <div class="frames" tabindex="0" aria-label="Screenshots" role="group">
+        <a class="shot" href="assets/riding.webp" aria-label="Enlarge screenshot · The willow path"><img src="assets/riding.webp" width="1120" height="700" alt="Ride beneath a canopy of willow branches with your unicorn." loading="eager" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/village.webp" aria-label="Enlarge screenshot · Rosepetal Village"><img src="assets/village.webp" width="1120" height="700" alt="Follow the trail of frosting from the wedding cake to the fountain." loading="eager" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/updraft.webp" aria-label="Enlarge screenshot · A parasol for a parachute"><img src="assets/updraft.webp" width="1120" height="700" alt="Glide over the flowers in Unicorn Meadow." loading="eager" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/flight.webp" aria-label="Enlarge screenshot · The sky above Rosavelle"><img src="assets/flight.webp" width="1120" height="700" alt="Spread your unicorn’s wings and chase the six bells." loading="eager" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/nightfall.webp" aria-label="Enlarge screenshot · Upside-Down Rainway"><img src="assets/nightfall.webp" width="1120" height="700" alt="Step through a rainbow to a place where water runs uphill." loading="lazy" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/portrait.webp" aria-label="Enlarge screenshot · A tiny visitor"><img src="assets/portrait.webp" width="1120" height="700" alt="Spot a little dragon and save a picture for your scrapbook." loading="lazy" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/court.webp" aria-label="Enlarge screenshot · All rise for Judge Fuzzwick"><img src="assets/court.webp" width="1120" height="700" alt="Bring your evidence to the court and question the witnesses." loading="lazy" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/spell.webp" aria-label="Enlarge screenshot · The endless bow"><img src="assets/spell.webp" width="1120" height="700" alt="Block a spell and time your counter in a magical duel." loading="lazy" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/bay.webp" aria-label="Enlarge screenshot · Marmalade Bay"><img src="assets/bay.webp" width="1120" height="700" alt="Visit the lighthouse and investigate a mystery by the sea." loading="lazy" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+        <a class="shot" href="assets/phone.webp" aria-label="Enlarge screenshot · Rosavelle on Android"><img src="assets/phone.webp" width="1120" height="700" alt="Move, look around and follow the fireflies with touch controls." loading="lazy" decoding="sync"><span><svg class="icon " aria-hidden="true"><use href="#zoom"/></svg></span></a>
+      </div>
+      <button type="button" data-turn="1" aria-label="Next screenshots" class="round" hidden><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <div class="pager" aria-label="Choose screenshots" role="group"></div>
+    <div class="synopsis">
+      <h3>The sunset went missing.</h3>
+      <p>For eleven days, Rosavelle has been stuck in the last pink minute before sunset. Then a unicorn crashes through a wedding cake, and a fairy decides you’re her lawyer.</p>
+      <p>Play as Lily or create your own hero. Question the guests, chase clues on unicorn wings, and decide how the mystery ends.</p>
+    </div>
+  </section>
+  <section class="atlas" id="world" aria-labelledby="atlas-title">
+  <div class="atlas__inner">
+    <h2 class="section-title" id="atlas-title">Explore Rosavelle</h2>
+    <div class="atlas__chart">
+      <img src="assets/atlas.webp" width="1942" height="809" loading="eager" fetchpriority="low" decoding="sync" alt="Illustrated map of Rosavelle, from the village by the river to the clock tower in the hills. The compass points the way to Marmalade Bay.">
+      <div class="atlas__pins" role="toolbar" aria-label="Choose a place" aria-describedby="atlas-keys" hidden></div>
+      <span class="atlas__sr" id="atlas-keys" hidden>Use the arrow keys to explore the map. Home and End jump to the first and last places.</span>
+    </div>
+    <div class="atlas__route">
+      <button class="atlas__step" type="button" aria-controls="atlas-places" aria-label="Previous place" data-step="-1" hidden>
+        <svg aria-hidden="true" viewBox="0 0 32 32" width="30" height="30" fill="none">
+          <path d="M26 16H6m8-8-8 8 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="m23 16 3-3 3 3-3 3Z" fill="currentColor"/>
+        </svg>
+      </button>
+      <ol class="atlas__places" id="atlas-places" aria-live="polite" aria-atomic="true">
+        <li data-x="13" data-y="76">
+          <h3>Rosepetal Village</h3>
+          <p>Rewind the wedding at the village fountain to see how a unicorn landed in the cake.</p>
+        </li>
+        <li data-x="29" data-y="45">
+          <h3>Whispering Fairy Forest</h3>
+          <p>Listen to the whispering oak, then play its song on the moonflowers.</p>
+        </li>
+        <li data-x="42" data-y="80">
+          <h3>Marzipan Court</h3>
+          <p>Make your case before Judge Fuzzwick with a mushroom on the witness stand.</p>
+        </li>
+        <li data-x="63" data-y="40">
+          <h3>Upside-Down Rainway</h3>
+          <p>Ride a waterfall with Mallow in a land where rivers tumble up into the sky.</p>
+        </li>
+        <li data-x="74" data-y="79">
+          <h3>Unicorn Meadow</h3>
+          <p>Build a racecourse for your unicorn, then try to outrun your own ghost.</p>
+        </li>
+        <li data-x="89" data-y="49">
+          <h3>Crystal Clock Tower</h3>
+          <p>Switch between Lily and Mallow to climb the gears of the kingdom’s clock.</p>
+        </li>
+        <li data-x="94.5" data-y="86">
+          <h3>Marmalade Bay</h3>
+          <p>Set sail for a seaside mystery involving a parcel that’s been returned 7,920 times.</p>
+        </li>
+      </ol>
+      <button class="atlas__step" type="button" aria-controls="atlas-places" aria-label="Next place" data-step="1" hidden>
+        <svg aria-hidden="true" viewBox="0 0 32 32" width="30" height="30" fill="none">
+          <path d="M6 16h20m-8-8 8 8-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="m3 16 3-3 3 3-3 3Z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+  <section class="download" id="download" aria-labelledby="play-title">
+    <svg class="icon seal" aria-hidden="true"><use href="#bloom"/></svg>
+    <h2 class="section-title" id="play-title">Ready to play?</h2>
+    <p>Get the full game for free. No account or internet connection needed to play.</p>
+    <div class="platforms">
+      <article><h3><svg class="icon " aria-hidden="true"><use href="#windows"/></svg> Windows</h3><b>64-bit PC · ZIP · 189 MB</b>
+        <p>Extract the whole ZIP and open <strong>Lily and the Pink Hour.exe</strong>. Keep the PCK file beside it. This portable build is unsigned.</p>
+        <a class="file-link" href="https://github.com/treymun/lily/releases/download/v4.0.0/Lily-and-the-Pink-Hour-4.0-Windows-x64.zip"><svg class="icon " aria-hidden="true"><use href="#down"/></svg> Download Windows ZIP</a></article>
+      <article><h3><svg class="icon " aria-hidden="true"><use href="#android"/></svg> Android</h3><b>Phone or tablet · APK · 243 MB</b>
+        <p>Open the signed APK on your Android device to install it. Play in landscape. Tap <strong>Book → Touch controls</strong> to adjust the buttons.</p>
+        <a class="file-link" href="https://github.com/treymun/lily/releases/download/v4.0.0/Lily-and-the-Pink-Hour-4.0-Android.apk"><svg class="icon " aria-hidden="true"><use href="#down"/></svg> Download Android APK</a></article>
+    </div>
+    <p class="meta"><a href="https://github.com/treymun/lily/releases/tag/v4.0.0">Version 4.0 release notes</a><svg class="icon " aria-hidden="true"><use href="#star"/></svg><a href="https://github.com/treymun/lily/releases/download/v4.0.0/Lily-4.0-SHA256.txt">SHA-256 checksums</a></p>
+  </section>
+  <section id="faq" class="questions" aria-label="Frequently asked questions">
+    <h2 class="section-title"><svg class="icon " aria-hidden="true"><use href="#star"/></svg>Before you set off<svg class="icon " aria-hidden="true"><use href="#star"/></svg></h2>
+    <div class="answers">
+      <details><summary>What kind of game is it?</summary><p>It’s a single-player mystery adventure. Ride or fly across seven districts, piece together clues, and use spells or conversation to settle a dispute. In between cases you can decorate your cottage, build a racecourse and take photos for your storybook.</p></details>
+      <details><summary>How do I get started?</summary><p>Choose <strong>Play as Lily</strong> or make a hero, then investigate the cake. On PC, use WASD or the arrow keys to move, E to interact and G to follow the fireflies. A controller works too. On Android, drag the stick, swipe the scenery to turn and tap <strong>Trail</strong> for help.</p></details>
+      <details><summary>Can I play offline?</summary><p>Yes. Once the game is installed, the whole adventure works offline. There are eight separate save books, so everyone can keep their own story.</p></details>
+      <details><summary>Can I move my story between Windows and Android?</summary><p>Open <strong>Continue Adventure → Manage books → Export with photographs</strong>. Move your <strong>.lily</strong> file to the other device and choose <strong>Import a travel book</strong>. Progress stays on each device until you transfer it again. Export to Files before uninstalling on Android.</p></details>
+      <details><summary>Which file should I download?</summary><p>Use the <a href="https://github.com/treymun/lily/releases/download/v4.0.0/Lily-and-the-Pink-Hour-4.0-Windows-x64.zip">Windows ZIP</a> on 64-bit Windows or the <a href="https://github.com/treymun/lily/releases/download/v4.0.0/Lily-and-the-Pink-Hour-4.0-Android.apk">Android APK</a> on Android. There’s no iPhone or Mac edition. The GitHub source archives contain this website. The <a href="https://github.com/treymun/lily/releases/tag/v4.0.0">release notes</a> include testing details and known issues.</p></details>
+    </div>
+  </section>
+</main>
+<footer><a class="brand" href="#home"><svg class="icon " aria-hidden="true"><use href="#bloom"/></svg> Lily and the Pink Hour</a><span>Imagined by Lily</span><a class="github" href="https://github.com/treymun/lily/releases">GitHub releases <span aria-hidden="true">↗</span></a></footer>
+<dialog class="viewer" aria-labelledby="image-title">
+  <div class="view-wrap"><button type="button" class="round dismiss" aria-label="Close image"><svg class="icon " aria-hidden="true"><use href="#close"/></svg></button>
+    <img class="full" alt=""><div class="view-bar">
+    <button type="button" class="round previous" aria-label="Previous image" data-slide="-1"><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></button>
+    <div aria-live="polite"><b id="image-title"></b><span id="number"></span></div>
+    <button type="button" class="round" aria-label="Next image" data-slide="1"><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div></div>
+</dialog>
+</body>
+</html>
